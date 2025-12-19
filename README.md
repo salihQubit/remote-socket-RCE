@@ -1,6 +1,4 @@
 # This is just to simulate the remote code excution to the server
-# name                           id                Section   Group
-# Salahadin Sadik             UGR/35317/16            1        2
 
 
 # Secure Java Socket Command Executor
